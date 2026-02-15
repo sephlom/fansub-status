@@ -1,0 +1,9 @@
+{
+  "titolo": "Be My Angel",
+  "batch": {
+    "status": "in_lavorazione"
+  },
+  "episodio": [ 
+    { "ep": 3, "fase": "in_lavorazione", "percentuale": 70 }
+  ]
+}
